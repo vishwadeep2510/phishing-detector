@@ -1,0 +1,52 @@
+
+# 🔹 Virtual Environment
+venv/
+.env/
+ENV/
+env/
+
+# 🔹 Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Environment variables (VERY IMPORTANT)
+.env
+
+# 🔹 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 🔹 Logs & temp files
+*.log
+*.tmp
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE files
+.vscode/
+.idea/
+
+Lib
+# 🔹 Model files (optional, if large)
+*.h5
+*.pt
+*.pth
+*.ckpt
+models/
+
+# 🔹 Dataset files (optional, if large)
+data/
+datasets/
+*.csv
+
+# 🔹 Vector DB / embeddings (your case 🔥)
+vector_store/
+faiss_index/
+*.index
+
+# 🔹 Output files
+outputs/
+results/
